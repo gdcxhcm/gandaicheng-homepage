@@ -1,0 +1,1974 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="甘代城的个人求职主页，聚焦短视频运营、电商内容与AIGC内容创作。">
+  <title>甘代城 | 短视频运营 / 电商内容 / AIGC内容创作</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f9fb;
+      --surface: #ffffff;
+      --surface-soft: #eef5f3;
+      --text: #17212b;
+      --muted: #5f6d7a;
+      --line: #d9e2ea;
+      --accent: #0f766e;
+      --accent-strong: #115e59;
+      --accent-soft: #d9f3ee;
+      --ink-soft: #2f4152;
+      --shadow: 0 18px 48px rgba(21, 43, 58, 0.1);
+      --radius: 8px;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        linear-gradient(180deg, rgba(15, 118, 110, 0.08), rgba(247, 249, 251, 0) 360px),
+        var(--bg);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(217, 226, 234, 0.72);
+      background: rgba(247, 249, 251, 0.92);
+      backdrop-filter: blur(16px);
+    }
+
+    .nav {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      min-width: 0;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .links {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 18px;
+      color: var(--ink-soft);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .links a {
+      padding: 8px 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .links a:hover {
+      color: var(--accent-strong);
+      border-bottom-color: var(--accent);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.65fr);
+      gap: 32px;
+      align-items: start;
+      padding: 64px 0 34px;
+    }
+
+    .hero-main {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 36px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.88);
+      box-shadow: var(--shadow);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      color: var(--accent-strong);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      margin-bottom: 12px;
+      font-size: clamp(36px, 5vw, 62px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    .headline {
+      max-width: 760px;
+      margin-bottom: 22px;
+      color: var(--ink-soft);
+      font-size: clamp(19px, 2vw, 25px);
+      font-weight: 750;
+      line-height: 1.45;
+    }
+
+    .summary {
+      max-width: 780px;
+      margin-bottom: 28px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .actions,
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .mini-skill-card {
+      flex: 1;
+      max-width: 620px;
+      margin-top: 34px;
+      padding: 16px;
+      border: 1px solid rgba(15, 118, 110, 0.2);
+      border-radius: var(--radius);
+      background:
+        linear-gradient(135deg, rgba(217, 243, 238, 0.82), rgba(255, 255, 255, 0.92)),
+        #ffffff;
+      box-shadow: 0 18px 42px rgba(21, 43, 58, 0.08);
+    }
+
+    .mini-skill-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .mini-skill-head h2 {
+      margin-bottom: 0;
+      font-size: 24px;
+      line-height: 1.2;
+    }
+
+    .mini-label {
+      margin-bottom: 0;
+      color: var(--accent-strong);
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .mini-skill-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .mini-skill-item {
+      min-height: 112px;
+      padding: 14px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.76);
+      border: 1px solid rgba(15, 118, 110, 0.12);
+    }
+
+    .mini-skill-item strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    .mini-skill-item p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .button.secondary {
+      background: #fff;
+      color: var(--accent-strong);
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+    }
+
+    .profile-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .avatar {
+      width: 74px;
+      height: 74px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 28px;
+      font-weight: 900;
+    }
+
+    .avatar-photo {
+      display: block;
+      width: 86px;
+      height: 86px;
+      object-fit: cover;
+      object-position: center 24%;
+      border: 3px solid rgba(255, 255, 255, 0.82);
+      box-shadow: 0 14px 32px rgba(21, 43, 58, 0.16);
+    }
+
+    .profile-card h2 {
+      margin: 0 0 8px;
+      font-size: 22px;
+    }
+
+    .profile-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .info-list {
+      display: grid;
+      gap: 12px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .info-list li {
+      display: grid;
+      grid-template-columns: 88px minmax(0, 1fr);
+      gap: 12px;
+      align-items: baseline;
+      font-size: 14px;
+    }
+
+    .info-list b {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .info-list span,
+    .info-list a {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    section {
+      padding: 34px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .section-head h2 {
+      margin-bottom: 0;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.2;
+    }
+
+    .section-head p {
+      max-width: 560px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .metric,
+    .case-card,
+    .skill-group,
+    .timeline-item,
+    .school-card,
+    .quote-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .metric {
+      min-height: 138px;
+      padding: 22px;
+    }
+
+    .metric strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--accent-strong);
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1;
+      overflow-wrap: anywhere;
+    }
+
+    .metric span {
+      display: block;
+      color: var(--text);
+      font-weight: 800;
+    }
+
+    .metric p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      padding: 24px;
+    }
+
+    .time {
+      color: var(--accent-strong);
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .role h3 {
+      margin-bottom: 4px;
+      font-size: 21px;
+      line-height: 1.3;
+    }
+
+    .company {
+      margin-bottom: 14px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .role ul,
+    .case-card ul,
+    .skill-group ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--ink-soft);
+    }
+
+    .role li,
+    .case-card li,
+    .skill-group li {
+      margin-bottom: 8px;
+    }
+
+    .role li:last-child,
+    .case-card li:last-child,
+    .skill-group li:last-child {
+      margin-bottom: 0;
+    }
+
+    .cases {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .case-card {
+      min-height: 245px;
+      padding: 20px;
+      background: linear-gradient(180deg, #fff, #f8fbfa);
+    }
+
+    .case-card h3,
+    .skill-group h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    .tag {
+      display: inline-flex;
+      margin-bottom: 14px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .skill-group {
+      padding: 20px;
+    }
+
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(300px, 0.85fr);
+      gap: 16px;
+    }
+
+    .school-card,
+    .quote-card {
+      padding: 24px;
+    }
+
+    .school-card h3,
+    .quote-card h3 {
+      margin-bottom: 10px;
+      font-size: 21px;
+    }
+
+    .school-card p,
+    .quote-card p {
+      margin-bottom: 0;
+      color: var(--ink-soft);
+    }
+
+    .footer {
+      margin-top: 24px;
+      padding: 28px 0 40px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer .page {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .back-top {
+      border: 0;
+      background: transparent;
+      color: var(--accent-strong);
+      cursor: pointer;
+      font: inherit;
+      font-weight: 800;
+    }
+
+    @media (max-width: 940px) {
+      .hero,
+      .timeline-item,
+      .bottom-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics,
+      .cases,
+      .skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .timeline-item {
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .page {
+        width: min(100% - 24px, 1120px);
+      }
+
+      .nav {
+        min-height: auto;
+        padding: 14px 0;
+        align-items: flex-start;
+      }
+
+      .links {
+        display: none;
+      }
+
+      .brand {
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        padding-top: 34px;
+      }
+
+      .hero-main,
+      .profile-card,
+      .timeline-item,
+      .school-card,
+      .quote-card {
+        padding: 22px;
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .section-head p {
+        margin-top: 8px;
+      }
+
+      .metrics,
+      .cases,
+      .skills {
+        grid-template-columns: 1fr;
+      }
+
+      .info-list li {
+        grid-template-columns: 64px 1fr;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .mini-skill-card {
+        margin-top: 24px;
+      }
+
+      .mini-skill-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer .page {
+        display: block;
+      }
+
+      .back-top {
+        margin-top: 12px;
+        padding: 0;
+      }
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(15, 118, 110, 0.14), transparent 26%),
+        radial-gradient(circle at 88% 12%, rgba(2, 132, 199, 0.12), transparent 24%),
+        linear-gradient(120deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0));
+      background-size: auto, auto, 260% 260%;
+      animation: pageLight 16s ease-in-out infinite alternate;
+    }
+
+    .hero-main,
+    .profile-card,
+    .metric,
+    .timeline-item,
+    .skill-group,
+    .school-card,
+    .quote-card,
+    .portfolio-card {
+      transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+    }
+
+    .hero-main:hover,
+    .profile-card:hover,
+    .metric:hover,
+    .timeline-item:hover,
+    .skill-group:hover,
+    .school-card:hover,
+    .quote-card:hover,
+    .portfolio-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(15, 118, 110, 0.34);
+      box-shadow: 0 22px 58px rgba(21, 43, 58, 0.14);
+    }
+
+    .creator-board {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(239, 250, 247, 0.94)),
+        var(--surface);
+    }
+
+    .creator-board::after {
+      content: "";
+      position: absolute;
+      top: -90px;
+      right: -130px;
+      width: 260px;
+      height: 260px;
+      background: conic-gradient(from 180deg, rgba(15, 118, 110, 0.2), rgba(2, 132, 199, 0.16), rgba(15, 118, 110, 0.2));
+      filter: blur(8px);
+      opacity: 0.78;
+      animation: rotateGlow 18s linear infinite;
+    }
+
+    .creator-board > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .creator-screen {
+      display: block;
+      padding: 14px;
+      border: 1px solid rgba(15, 118, 110, 0.18);
+      border-radius: var(--radius);
+      background: #10212d;
+      color: #d9f3ee;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05), 0 18px 44px rgba(16, 33, 45, 0.2);
+    }
+
+    .screen-top {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .screen-top span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #6ee7d8;
+      opacity: 0.82;
+    }
+
+    .video-frame {
+      position: relative;
+      min-height: 156px;
+      overflow: hidden;
+      border-radius: 7px;
+      background:
+        linear-gradient(160deg, rgba(20, 184, 166, 0.22), rgba(14, 165, 233, 0.14)),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 28px),
+        #132a36;
+    }
+
+    .hero-portfolio-video {
+      width: 100%;
+      min-height: 156px;
+      max-height: 260px;
+      display: block;
+      border: 0;
+      border-radius: 7px;
+      background: #132a36;
+      object-fit: cover;
+    }
+
+    .video-frame::before {
+      content: "";
+      position: absolute;
+      inset: 18px 26px 44px;
+      border-radius: 8px;
+      border: 1px solid rgba(217, 243, 238, 0.22);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.03));
+      animation: floatCard 4.8s ease-in-out infinite;
+    }
+
+    .play-mark {
+      position: absolute;
+      left: 50%;
+      top: 43%;
+      width: 48px;
+      height: 48px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.08);
+    }
+
+    .play-mark::after {
+      content: "";
+      position: absolute;
+      left: 19px;
+      top: 14px;
+      border-left: 14px solid var(--accent);
+      border-top: 10px solid transparent;
+      border-bottom: 10px solid transparent;
+    }
+
+    .caption-line {
+      position: absolute;
+      left: 24px;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(217, 243, 238, 0.88);
+      animation: captionPulse 2.8s ease-in-out infinite;
+    }
+
+    .line-one {
+      right: 62px;
+      bottom: 22px;
+    }
+
+    .line-two {
+      right: 122px;
+      bottom: 10px;
+      animation-delay: 0.35s;
+    }
+
+    .track-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+      font-size: 11px;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .track-list span {
+      padding: 7px 6px;
+      border-radius: 6px;
+      background: rgba(217, 243, 238, 0.11);
+      color: #b9fff4;
+    }
+
+    .portfolio-section {
+      position: relative;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .portfolio-card {
+      min-height: 380px;
+      display: flex;
+      flex-direction: column;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 14px 34px rgba(21, 43, 58, 0.07);
+    }
+
+    .portfolio-card h3 {
+      margin-bottom: 8px;
+      font-size: 19px;
+      line-height: 1.35;
+    }
+
+    .portfolio-card p {
+      flex: 1;
+      margin-bottom: 16px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .featured-portfolio {
+      background: linear-gradient(180deg, #ffffff, #f1fbf8);
+      border-color: rgba(15, 118, 110, 0.28);
+    }
+
+    .portfolio-media {
+      position: relative;
+      min-height: 170px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      border-radius: var(--radius);
+      background: #112231;
+    }
+
+    .portfolio-video {
+      width: 100%;
+      min-height: 210px;
+      max-height: 320px;
+      display: block;
+      margin-bottom: 16px;
+      border: 10px solid #10212d;
+      border-radius: var(--radius);
+      background: #10212d;
+      object-fit: cover;
+      box-shadow: 0 14px 34px rgba(21, 43, 58, 0.12);
+    }
+
+    .shine {
+      position: absolute;
+      inset: 0;
+      transform: translateX(-80%);
+      background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+      animation: shineMove 4.5s ease-in-out infinite;
+    }
+
+    .product-preview {
+      background:
+        linear-gradient(135deg, rgba(15, 118, 110, 0.86), rgba(14, 165, 233, 0.62)),
+        #10212d;
+    }
+
+    .product-box {
+      position: absolute;
+      left: 28px;
+      bottom: 28px;
+      width: 74px;
+      height: 96px;
+      border-radius: 8px;
+      background: linear-gradient(155deg, #ffffff, #d9f3ee);
+      box-shadow: 14px 14px 0 rgba(16, 33, 45, 0.22);
+      animation: floatCard 5s ease-in-out infinite;
+    }
+
+    .product-copy {
+      position: absolute;
+      left: 122px;
+      right: 24px;
+      top: 48px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .product-copy i {
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .product-copy i:nth-child(2) {
+      width: 72%;
+    }
+
+    .product-copy i:nth-child(3) {
+      width: 48%;
+    }
+
+    .human-preview {
+      background:
+        radial-gradient(circle at 50% 34%, rgba(255, 255, 255, 0.22), transparent 22%),
+        linear-gradient(145deg, #1e3a4a, #0f766e);
+    }
+
+    .human-head {
+      position: absolute;
+      left: 50%;
+      top: 34px;
+      width: 54px;
+      height: 54px;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: #effaf7;
+    }
+
+    .human-body {
+      position: absolute;
+      left: 50%;
+      top: 94px;
+      width: 104px;
+      height: 76px;
+      transform: translateX(-50%);
+      border-radius: 42px 42px 0 0;
+      background: rgba(239, 250, 247, 0.92);
+    }
+
+    .voice-wave {
+      position: absolute;
+      right: 20px;
+      bottom: 20px;
+      display: flex;
+      align-items: end;
+      gap: 5px;
+      height: 34px;
+    }
+
+    .voice-wave i {
+      width: 5px;
+      border-radius: 999px;
+      background: #b9fff4;
+      animation: wave 1.2s ease-in-out infinite;
+    }
+
+    .voice-wave i:nth-child(1) { height: 12px; }
+    .voice-wave i:nth-child(2) { height: 26px; animation-delay: 0.1s; }
+    .voice-wave i:nth-child(3) { height: 18px; animation-delay: 0.2s; }
+    .voice-wave i:nth-child(4) { height: 31px; animation-delay: 0.3s; }
+    .voice-wave i:nth-child(5) { height: 15px; animation-delay: 0.4s; }
+
+    .video-preview {
+      background:
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.07) 0 1px, transparent 1px 34px),
+        linear-gradient(135deg, #10212d, #1f4d5d);
+    }
+
+    .timeline-bar {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 26px;
+      height: 12px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .timeline-bar::after {
+      content: "";
+      display: block;
+      width: 58%;
+      height: 100%;
+      border-radius: inherit;
+      background: #6ee7d8;
+      animation: progressMove 3.5s ease-in-out infinite;
+    }
+
+    .subtitle-box {
+      position: absolute;
+      left: 20px;
+      right: 20px;
+      bottom: 52px;
+      padding: 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.9);
+      color: #10212d;
+      font-size: 12px;
+      font-weight: 900;
+      text-align: center;
+    }
+
+    .sound-dots {
+      position: absolute;
+      left: 50%;
+      top: 38px;
+      display: flex;
+      gap: 10px;
+      transform: translateX(-50%);
+    }
+
+    .sound-dots i {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: rgba(217, 243, 238, 0.92);
+      animation: dotPulse 1.5s ease-in-out infinite;
+    }
+
+    .sound-dots i:nth-child(2) { animation-delay: 0.2s; }
+    .sound-dots i:nth-child(3) { animation-delay: 0.4s; }
+
+    .result-preview {
+      display: flex;
+      flex-wrap: wrap;
+      align-content: center;
+      gap: 10px;
+      padding: 18px;
+      background:
+        linear-gradient(135deg, rgba(15, 118, 110, 0.16), rgba(2, 132, 199, 0.18)),
+        #ffffff;
+    }
+
+    .metric-badge {
+      display: inline-flex;
+      padding: 10px 12px;
+      border-radius: 999px;
+      background: #10212d;
+      color: #d9f3ee;
+      font-weight: 900;
+      animation: floatCard 4.2s ease-in-out infinite;
+    }
+
+    .image-edit-preview {
+      background:
+        linear-gradient(135deg, rgba(15, 118, 110, 0.12), rgba(14, 165, 233, 0.18)),
+        #f8fbfa;
+    }
+
+    .before-panel,
+    .after-panel {
+      position: absolute;
+      top: 24px;
+      width: 78px;
+      height: 104px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 900;
+      box-shadow: 0 14px 28px rgba(21, 43, 58, 0.12);
+    }
+
+    .before-panel {
+      left: 24px;
+      background: #d6dee7;
+      color: #5f6d7a;
+      transform: rotate(-4deg);
+    }
+
+    .after-panel {
+      left: 86px;
+      background: linear-gradient(145deg, #ffffff, #d9f3ee);
+      color: var(--accent-strong);
+      transform: rotate(4deg);
+      animation: floatCard 4.6s ease-in-out infinite;
+    }
+
+    .retouch-tools {
+      position: absolute;
+      right: 22px;
+      bottom: 26px;
+      display: grid;
+      gap: 9px;
+      width: 72px;
+    }
+
+    .retouch-tools i {
+      height: 9px;
+      border-radius: 999px;
+      background: rgba(15, 118, 110, 0.72);
+    }
+
+    .retouch-tools i:nth-child(2) {
+      width: 78%;
+      background: rgba(14, 165, 233, 0.62);
+    }
+
+    .retouch-tools i:nth-child(3) {
+      width: 52%;
+      background: rgba(16, 33, 45, 0.38);
+    }
+
+    .product-compare-card {
+      background: linear-gradient(180deg, #ffffff, #f1fbf8);
+      border-color: rgba(15, 118, 110, 0.28);
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .compare-item {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      overflow: hidden;
+      padding: 6px;
+      border-radius: var(--radius);
+      background: #10212d;
+      box-shadow: 0 12px 26px rgba(21, 43, 58, 0.1);
+    }
+
+    .compare-item img {
+      display: block;
+      width: 100%;
+      height: 92px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .compare-item img:first-child {
+      opacity: 0.78;
+      filter: saturate(0.82);
+    }
+
+    .screenshot-preview {
+      background:
+        linear-gradient(145deg, #10212d, #16445a);
+    }
+
+    .real-gallery {
+      min-height: 220px;
+      display: grid;
+      grid-template-rows: minmax(0, 1fr) 48px;
+      gap: 8px;
+      padding: 8px;
+      background:
+        linear-gradient(145deg, rgba(16, 33, 45, 0.98), rgba(15, 76, 92, 0.9));
+    }
+
+    .real-gallery img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .gallery-main {
+      min-height: 0;
+      border: 1px solid rgba(217, 243, 238, 0.22);
+      box-shadow: 0 12px 24px rgba(16, 33, 45, 0.22);
+    }
+
+    .gallery-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      min-height: 0;
+    }
+
+    .gallery-strip img {
+      border: 1px solid rgba(217, 243, 238, 0.2);
+      opacity: 0.86;
+    }
+
+    .account-proof {
+      flex: 0;
+      margin: -2px 0 0;
+      padding: 12px 14px;
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      background: rgba(217, 243, 238, 0.62);
+      color: var(--accent-strong);
+      font-size: 15px;
+      font-weight: 900;
+      line-height: 1.55;
+    }
+
+    .manual-carousel {
+      min-height: 230px;
+      margin: 0;
+      padding: 10px;
+      background:
+        linear-gradient(145deg, rgba(16, 33, 45, 0.98), rgba(15, 76, 92, 0.9));
+    }
+
+    .carousel-track {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 208px;
+      overflow: hidden;
+      border-radius: 6px;
+    }
+
+    .carousel-track img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: translateX(18px) scale(1.01);
+      transition: opacity 360ms ease, transform 420ms ease;
+    }
+
+    .carousel-track img.is-active {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+    }
+
+    .carousel-button {
+      position: absolute;
+      top: 50%;
+      z-index: 2;
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(217, 243, 238, 0.42);
+      border-radius: 50%;
+      background: rgba(16, 33, 45, 0.72);
+      color: #ffffff;
+      cursor: pointer;
+      font: inherit;
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1;
+      transform: translateY(-50%);
+    }
+
+    .carousel-button:hover {
+      background: rgba(15, 118, 110, 0.92);
+    }
+
+    .carousel-button.prev {
+      left: 18px;
+    }
+
+    .carousel-button.next {
+      right: 18px;
+    }
+
+    .carousel-dots {
+      position: absolute;
+      left: 50%;
+      bottom: 18px;
+      z-index: 2;
+      display: flex;
+      gap: 7px;
+      transform: translateX(-50%);
+    }
+
+    .carousel-dots span {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.46);
+    }
+
+    .carousel-dots span.is-active {
+      width: 22px;
+      background: #6ee7d8;
+    }
+
+    .product-video-card {
+      gap: 14px;
+      background: linear-gradient(180deg, #ffffff, #f1fbf8);
+      border-color: rgba(15, 118, 110, 0.28);
+    }
+
+    .product-video-card .tag {
+      margin-bottom: 0;
+    }
+
+    .product-video-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .product-video-grid video {
+      width: 100%;
+      min-height: 190px;
+      max-height: 280px;
+      display: block;
+      border: 10px solid #10212d;
+      border-radius: var(--radius);
+      background: #10212d;
+      object-fit: cover;
+      box-shadow: 0 14px 34px rgba(21, 43, 58, 0.12);
+    }
+
+    .screenshot-window {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      top: 24px;
+      height: 88px;
+      padding: 14px;
+      display: grid;
+      gap: 10px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.92);
+    }
+
+    .screenshot-window i {
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(15, 118, 110, 0.72);
+    }
+
+    .screenshot-window i:nth-child(2) {
+      width: 72%;
+      background: rgba(14, 165, 233, 0.58);
+    }
+
+    .screenshot-window i:nth-child(3) {
+      width: 46%;
+      background: rgba(16, 33, 45, 0.34);
+    }
+
+    .chart-line {
+      position: absolute;
+      left: 28px;
+      right: 28px;
+      bottom: 30px;
+      height: 42px;
+      border-left: 2px solid rgba(217, 243, 238, 0.34);
+      border-bottom: 2px solid rgba(217, 243, 238, 0.34);
+    }
+
+    .chart-line::after {
+      content: "";
+      position: absolute;
+      left: 8px;
+      right: 0;
+      bottom: 6px;
+      height: 28px;
+      clip-path: polygon(0 74%, 24% 52%, 46% 58%, 72% 22%, 100% 10%, 100% 100%, 0 100%);
+      background: linear-gradient(90deg, rgba(110, 231, 216, 0.28), rgba(110, 231, 216, 0.78));
+      animation: progressMove 3.8s ease-in-out infinite;
+    }
+
+    .youtube-preview {
+      background:
+        linear-gradient(145deg, #152431, #0f4c5c);
+    }
+
+    .youtube-home-preview {
+      display: grid;
+      place-items: center;
+      padding: 8px;
+      background:
+        linear-gradient(145deg, rgba(16, 33, 45, 0.98), rgba(15, 76, 92, 0.9));
+    }
+
+    .youtube-home-preview img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid rgba(217, 243, 238, 0.2);
+    }
+
+    .youtube-collage {
+      grid-template-rows: minmax(130px, 1.25fr) 74px;
+      gap: 8px;
+    }
+
+    .youtube-collage .youtube-main-shot {
+      min-height: 0;
+      object-position: center;
+    }
+
+    .youtube-small-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      min-height: 0;
+    }
+
+    .youtube-small-grid img {
+      min-width: 0;
+      min-height: 0;
+      object-position: center;
+    }
+
+    .youtube-play {
+      position: absolute;
+      left: 22px;
+      top: 22px;
+      width: 92px;
+      height: 62px;
+      border-radius: 14px;
+      background: #ffffff;
+      box-shadow: 0 14px 28px rgba(16, 33, 45, 0.18);
+    }
+
+    .youtube-play::after {
+      content: "";
+      position: absolute;
+      left: 38px;
+      top: 20px;
+      border-left: 18px solid var(--accent);
+      border-top: 11px solid transparent;
+      border-bottom: 11px solid transparent;
+    }
+
+    .youtube-stats {
+      position: absolute;
+      left: 132px;
+      right: 22px;
+      top: 30px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .youtube-stats i {
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(217, 243, 238, 0.84);
+    }
+
+    .youtube-stats i:nth-child(2) {
+      width: 76%;
+      background: rgba(110, 231, 216, 0.74);
+    }
+
+    .youtube-stats i:nth-child(3) {
+      width: 54%;
+      background: rgba(14, 165, 233, 0.7);
+    }
+
+    .metric-badge:nth-child(2) {
+      animation-delay: 0.25s;
+    }
+
+    .metric-badge:nth-child(3) {
+      animation-delay: 0.5s;
+    }
+
+    .ghost-button {
+      min-height: 40px;
+      border: 1px dashed rgba(15, 118, 110, 0.48);
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      cursor: default;
+      font: inherit;
+      font-weight: 900;
+    }
+
+    .ghost-button.filled {
+      border-style: solid;
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .reveal {
+      opacity: 1;
+      transform: translateY(14px);
+      transition: opacity 680ms ease, transform 680ms ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes pageLight {
+      from { background-position: 0 0, 0 0, 0% 50%; }
+      to { background-position: 0 0, 0 0, 100% 50%; }
+    }
+
+    @keyframes rotateGlow {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes captionPulse {
+      0%, 100% { opacity: 0.52; transform: scaleX(0.86); transform-origin: left; }
+      50% { opacity: 1; transform: scaleX(1); transform-origin: left; }
+    }
+
+    @keyframes shineMove {
+      0%, 48% { transform: translateX(-90%); }
+      78%, 100% { transform: translateX(90%); }
+    }
+
+    @keyframes wave {
+      0%, 100% { transform: scaleY(0.58); }
+      50% { transform: scaleY(1); }
+    }
+
+    @keyframes progressMove {
+      0%, 100% { width: 42%; }
+      50% { width: 78%; }
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { transform: scale(0.72); opacity: 0.5; }
+      50% { transform: scale(1); opacity: 1; }
+    }
+
+    @media (max-width: 940px) {
+      .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+    }
+
+    @media (max-width: 680px) {
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .creator-screen {
+        padding: 12px;
+      }
+
+      .video-frame,
+      .portfolio-media {
+        min-height: 150px;
+      }
+
+      .compare-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="page nav" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="返回首页">
+        甘代城
+        <span>短视频运营 / 电商内容 / AIGC内容创作</span>
+      </a>
+      <div class="links">
+        <a href="#highlights">亮点</a>
+        <a href="#experience">经历</a>
+        <a href="#cases">作品集</a>
+        <a href="#skills">技能</a>
+        <a href="#contact">联系</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="page">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-main">
+        <p class="eyebrow">27届本科在读 · 安徽财经大学</p>
+        <h1 id="hero-title">甘代城</h1>
+        <p class="headline">面向短视频运营、电商内容与AIGC内容创作岗位，擅长从账号冷启动到内容制作、复盘增长的完整链路。</p>
+        <p class="summary">具备海外社媒账号运营、产品视频制作、电商主图优化与AIGC批量内容生产经验。能独立完成脚本、拍摄、剪辑、调色、字幕包装与Prompt模板优化，关注内容转化与传播效果。</p>
+        <div class="actions" id="contact">
+          <a class="button" href="mailto:2403498919@qq.com">邮箱联系</a>
+          <a class="button secondary" href="tel:18350922923">电话沟通</a>
+        </div>
+        <div class="mini-skill-card" aria-label="核心技能">
+          <div class="mini-skill-head">
+            <h2>技能</h2>
+            <p class="mini-label">内容制作 · 电商运营 · AIGC</p>
+          </div>
+          <div class="mini-skill-grid">
+            <div class="mini-skill-item">
+              <strong>视频制作</strong>
+              <p>剪映、脚本撰写、调色、字幕包装、电商视频剪辑。</p>
+            </div>
+            <div class="mini-skill-item">
+              <strong>AIGC内容</strong>
+              <p>AI视频生成、数字人口播、Prompt指令撰写与优化。</p>
+            </div>
+            <div class="mini-skill-item">
+              <strong>电商运营</strong>
+              <p>商品卖点挖掘、主图优化、跨境内容引流与上架。</p>
+            </div>
+            <div class="mini-skill-item">
+              <strong>AI工具</strong>
+              <p>豆包、ChatGPT、Midjourney、即梦、FLOW。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="profile-card creator-board" aria-label="个人信息与创作预览">
+        <img class="avatar avatar-photo" src="蓝底西装证件照.png" alt="甘代城证件照">
+        <div class="creator-screen">
+          <div class="screen-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <video class="hero-portfolio-video" src="作品集.mp4" controls muted preload="metadata" playsinline></video>
+          <div class="track-list">
+            <span>AI Product</span>
+            <span>Digital Human</span>
+            <span>Visual Proof</span>
+          </div>
+        </div>
+        <div>
+          <h2>内容创作型候选人</h2>
+          <p>能把产品卖点、视频节奏、AI工具和电商转化串成一条完整内容链路。</p>
+        </div>
+        <ul class="info-list">
+          <li><b>学校</b><span>安徽财经大学</span></li>
+          <li><b>专业</b><span>信息管理与信息系统</span></li>
+          <li><b>学历</b><span>本科27届毕业生（在读）</span></li>
+          <li><b>邮箱</b><a href="mailto:2403498919@qq.com">2403498919@qq.com</a></li>
+          <li><b>电话</b><a href="tel:18350922923">18350922923</a></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="section-head">
+        <h2 id="experience-title">实习经历</h2>
+        <p>覆盖海外账号运营、电商视觉、短视频制作与AIGC内容流程搭建。</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="time">2026.01 — 至今</div>
+          <div class="role">
+            <h3>电商运营 / 视频剪辑实习生</h3>
+            <p class="company">厦门萌佳科技有限公司</p>
+            <ul>
+              <li>负责跨境及多元品类短视频全流程创作，完成测糖仪软广、考编类AI数字人口播、Token相关软广视频制作。</li>
+              <li>主导木制茶盘、盘子产品电商主图精修优化，通过质感强化与卖点呈现提升产品视觉竞争力。</li>
+              <li>搭建AIGC内容产出流程，优化Prompt指令与模板，实现素材批量生产，提升多品类内容适配效率。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="time">2025.01 — 2025.12</div>
+          <div class="role">
+            <h3>视频剪辑 / 运营实习生</h3>
+            <p class="company">不脂于木（建瓯）木业有限公司</p>
+            <ul>
+              <li>独立负责TikTok、YouTube海外账号从0到1搭建与运营，完成账号定位、内容规划、发布复盘全流程。</li>
+              <li>独立完成产品视频制作，覆盖脚本撰写、实拍素材拍摄、剪辑调色、字幕包装，并适配海外平台传播场景。</li>
+              <li>打造多条爆款视频，YouTube累计获得500万+总观看量，TikTok沉淀17万粉丝、累计30万+点赞。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cases" class="portfolio-section" aria-labelledby="cases-title">
+      <div class="section-head">
+        <h2 id="cases-title">作品集</h2>
+        <p>包括AICG产品广告展示、数字人口播、AI视频+字幕配音、电商主图修改、TikTok账号成果、YouTube账号成果等内容，集中呈现内容制作与账号运营能力。</p>
+      </div>
+      <div class="portfolio-grid">
+        <article class="portfolio-card ai-product-card">
+          <video class="portfolio-video" src="AI茶盘展示.mp4" controls muted preload="metadata" playsinline></video>
+          <span class="tag">AI产品展示</span>
+          <h3>产品卖点可视化</h3>
+          <p>AI茶盘展示视频，呈现产品质感、卖点表达和广告展示效果。</p>
+        </article>
+        <article class="portfolio-card digital-human-card">
+          <video class="portfolio-video" src="数字人.mp4" controls muted preload="metadata" playsinline></video>
+          <span class="tag">数字人口播</span>
+          <h3>AI主播软广内容</h3>
+          <p>数字人口播成片展示，覆盖脚本文案、配音风格和投放场景，呈现从脚本到成片的执行能力。</p>
+        </article>
+        <article class="portfolio-card ai-video-card">
+          <div class="product-video-grid">
+            <video src="产品软广告.mp4" controls muted preload="metadata" playsinline></video>
+            <video src="广告宣传视频.mp4" controls muted preload="metadata" playsinline></video>
+          </div>
+          <span class="tag">AI视频+字幕配音</span>
+          <h3>完整成片工作流</h3>
+          <p>展示产品软广告与广告宣传视频，覆盖AI视频生成、字幕包装、配音和剪辑节奏优化。</p>
+        </article>
+        <article class="portfolio-card product-compare-card">
+          <span class="tag">电商主图修改</span>
+          <h3>商品视觉前后对比</h3>
+          <div class="compare-grid" aria-label="6个产品主图修改前后对比">
+            <div class="compare-item">
+              <img src="产品1前.jpg" alt="产品1修改前">
+              <img src="产品1后.png" alt="产品1修改后">
+            </div>
+            <div class="compare-item">
+              <img src="产品2前.jpg" alt="产品2修改前">
+              <img src="产品2后.png" alt="产品2修改后">
+            </div>
+            <div class="compare-item">
+              <img src="产品3前.jpg" alt="产品3修改前">
+              <img src="产品3后.png" alt="产品3修改后">
+            </div>
+            <div class="compare-item">
+              <img src="产品4前.jpg" alt="产品4修改前">
+              <img src="产品4后.png" alt="产品4修改后">
+            </div>
+            <div class="compare-item">
+              <img src="产品5前.jpg" alt="产品5修改前">
+              <img src="产品5后.png" alt="产品5修改后">
+            </div>
+            <div class="compare-item">
+              <img src="产品6前.jpg" alt="产品6修改前">
+              <img src="产品6后.png" alt="产品6修改后">
+            </div>
+          </div>
+          <p>展示6组产品主图修改前后对比，突出质感强化、画面清洁度和电商视觉转化导向。</p>
+        </article>
+        <article class="portfolio-card featured-portfolio">
+          <div class="portfolio-media screenshot-preview real-gallery">
+            <img class="gallery-main" src="TIKTOK运营截图 (1).png" alt="TikTok账号主页运营截图">
+            <div class="gallery-strip" aria-label="TikTok运营截图缩略图">
+              <img src="TIKTOK运营截图 (2).png" alt="TikTok运营截图二">
+              <img src="TIKTOK运营截图 (3).png" alt="TikTok运营截图三">
+              <img src="TIKTOK运营截图 (4).png" alt="TikTok运营截图四">
+              <img src="TIKTOK运营截图 (5).png" alt="TikTok运营截图五">
+            </div>
+          </div>
+          <span class="tag">TikTok账号成果</span>
+          <p class="account-proof">TikTok账号沉淀17万粉丝、累计30万+点赞。</p>
+          <div class="portfolio-media manual-carousel" data-manual-carousel>
+            <button class="carousel-button prev" type="button" aria-label="上一张TikTok轮播图" data-prev>‹</button>
+            <div class="carousel-track">
+              <img class="is-active" src="TIKTOK轮播图 (1).png" alt="TikTok轮播图一">
+              <img src="TIKTOK轮播图 (3).png" alt="TikTok轮播图二">
+              <img src="TIKTOK轮播图 (4).png" alt="TikTok轮播图三">
+              <img src="TIKTOK轮播图 (5).png" alt="TikTok轮播图四">
+              <img src="TIKTOK轮播图 (6).png" alt="TikTok轮播图五">
+            </div>
+            <button class="carousel-button next" type="button" aria-label="下一张TikTok轮播图" data-next>›</button>
+            <div class="carousel-dots" aria-hidden="true">
+              <span class="is-active"></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </article>
+        <article class="portfolio-card">
+          <div class="portfolio-media youtube-home-preview youtube-collage">
+            <img class="youtube-main-shot" src="YOUTUBE主页 (4).png" alt="YouTube账号主页主图">
+            <div class="youtube-small-grid">
+              <img src="YOUTUBE主页 (1).png" alt="YouTube主页视频列表截图">
+              <img src="YOUTUBE主页 (2).png" alt="YouTube频道数据截图">
+              <img src="YOUTUBE主页 (3).png" alt="YouTube频道信息截图">
+              <img src="YOUTUBE主页 (5).png" alt="YouTube热门内容截图">
+            </div>
+          </div>
+          <span class="tag">YouTube账号成果</span>
+          <p class="account-proof">YouTube账号累计获得500万+总观看量，单条视频最高100万+观看量。</p>
+          <div class="portfolio-media manual-carousel" data-manual-carousel>
+            <button class="carousel-button prev" type="button" aria-label="上一张YouTube轮播图" data-prev>‹</button>
+            <div class="carousel-track">
+              <img class="is-active" src="YOUTUBE轮播图 (1).png" alt="YouTube轮播图一">
+              <img src="YOUTUBE轮播图 (2).png" alt="YouTube轮播图二">
+              <img src="YOUTUBE轮播图 (3).png" alt="YouTube轮播图三">
+              <img src="YOUTUBE轮播图 (4).png" alt="YouTube轮播图四">
+              <img src="YOUTUBE轮播图 (5).png" alt="YouTube轮播图五">
+            </div>
+            <button class="carousel-button next" type="button" aria-label="下一张YouTube轮播图" data-next>›</button>
+            <div class="carousel-dots" aria-hidden="true">
+              <span class="is-active"></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </article>
+        <article class="portfolio-card product-video-card">
+          <span class="tag">AICG产品广告展示</span>
+          <div class="product-video-grid">
+            <video src="产品展示1.mp4" controls muted preload="metadata" playsinline></video>
+            <video src="产品展示2.mp4" controls muted preload="metadata" playsinline></video>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="highlights" aria-labelledby="highlights-title">
+      <div class="section-head">
+        <h2 id="highlights-title">数据亮点</h2>
+        <p>用可量化结果呈现内容执行、账号增长与团队协作能力。</p>
+      </div>
+      <div class="metrics">
+        <article class="metric">
+          <strong>500万+</strong>
+          <span>YouTube总观看量</span>
+          <p>围绕产品制作过程和产品展示进行内容规划与发布复盘。</p>
+        </article>
+        <article class="metric">
+          <strong>100万+</strong>
+          <span>单条视频最高播放</span>
+          <p>通过视频节奏优化和核心卖点提炼提升传播效果。</p>
+        </article>
+        <article class="metric">
+          <strong>17万</strong>
+          <span>TikTok粉丝沉淀</span>
+          <p>参与海外账号从0到1搭建，实现冷启动与稳定增长。</p>
+        </article>
+        <article class="metric">
+          <strong>1000+</strong>
+          <span>推文产出与审核</span>
+          <p>在校宣传部统筹内容物料审核与发布，沉淀团队管理经验。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <h2 id="skills-title">职业技能</h2>
+        <p>围绕内容创作、电商运营和AI工具应用形成可执行的工作能力。</p>
+      </div>
+      <div class="skills">
+        <article class="skill-group">
+          <h3>视频制作</h3>
+          <ul>
+            <li>剪映</li>
+            <li>调色 / 字幕包装</li>
+            <li>电商视频脚本撰写</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>AIGC工具</h3>
+          <ul>
+            <li>即梦、FLOW</li>
+            <li>AI数字人口播</li>
+            <li>Prompt撰写与优化</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>电商运营</h3>
+          <ul>
+            <li>跨境独立站产品上架</li>
+            <li>商品卖点挖掘</li>
+            <li>内容运营引流</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>AI与设计辅助</h3>
+          <ul>
+            <li>豆包、ChatGPT</li>
+            <li>Midjourney</li>
+            <li>AI辅助脚本策划</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="campus-title">
+      <div class="bottom-grid">
+        <article class="school-card">
+          <h2 id="campus-title">在校经历</h2>
+          <h3>校学生团体联合会 · 宣传部部长</h3>
+          <p>2023.10 — 2024.10，统筹社团全平台宣传内容，负责推文、海报等物料审核与发布，累计产出并审核推文1000+篇。组织视频剪辑与PS专项培训，帮助团队提升视频制作与视觉设计能力。</p>
+        </article>
+        <article class="quote-card">
+          <h2>自我评价</h2>
+          <h3>执行力强，关注内容落地效果</h3>
+          <p>具备电商短视频、AIGC内容创作与主图优化经验，熟练运用剪辑及AI工具。对电商内容创作有热情，期待在岗位中持续深耕成长。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="page">
+      <span>© 2026 甘代城 · 个人求职主页</span>
+      <button class="back-top" type="button" data-back-top>返回顶部</button>
+    </div>
+  </footer>
+
+  <script>
+    var revealTargets = document.querySelectorAll(".metric, .timeline-item, .portfolio-card, .skill-group, .school-card, .quote-card");
+
+    revealTargets.forEach(function (item, index) {
+      item.classList.add("reveal");
+      item.style.transitionDelay = Math.min(index * 45, 260) + "ms";
+    });
+
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealTargets.forEach(function (item) {
+        observer.observe(item);
+      });
+    } else {
+      revealTargets.forEach(function (item) {
+        item.classList.add("is-visible");
+      });
+    }
+
+    document.querySelectorAll("[data-manual-carousel]").forEach(function (carousel) {
+      var slides = carousel.querySelectorAll(".carousel-track img");
+      var dots = carousel.querySelectorAll(".carousel-dots span");
+      var prev = carousel.querySelector("[data-prev]");
+      var next = carousel.querySelector("[data-next]");
+      var current = 0;
+
+      function showSlide(index) {
+        slides[current].classList.remove("is-active");
+        dots[current].classList.remove("is-active");
+        current = (index + slides.length) % slides.length;
+        slides[current].classList.add("is-active");
+        dots[current].classList.add("is-active");
+      }
+
+      if (slides.length < 2) {
+        return;
+      }
+
+      prev.addEventListener("click", function () {
+        showSlide(current - 1);
+      });
+
+      next.addEventListener("click", function () {
+        showSlide(current + 1);
+      });
+    });
+
+    document.querySelector("[data-back-top]").addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
